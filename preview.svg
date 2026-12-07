@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Crop Monitoring illustrated preview">
+<rect width="920" height="350" rx="18" fill="#10232c"/>
+<g font-family="sans-serif" fill="white"><text x="40" y="60" font-size="32" font-weight="bold">Crop Monitoring</text><text x="40" y="94" font-size="17" fill="#92e3ac">Select a field, date range and satellite sources</text>
+<circle cx="50" cy="133" r="7" fill="#92e3ac"/><text x="70" y="140" font-size="18">Landsat</text>
+<circle cx="50" cy="169" r="7" fill="#92e3ac"/><text x="70" y="176" font-size="18">Sentinel</text>
+<circle cx="50" cy="205" r="7" fill="#92e3ac"/><text x="70" y="212" font-size="18">MODIS</text>
+<circle cx="50" cy="241" r="7" fill="#92e3ac"/><text x="70" y="248" font-size="18">VIIRS</text>
+<circle cx="50" cy="277" r="7" fill="#92e3ac"/><text x="70" y="284" font-size="18">SMAP</text>
+<rect x="450" y="33" width="430" height="276" rx="15" fill="#203f48"/>
+<g stroke="#203f48" stroke-width="5"><path fill="#619e7d" d="M475 60H680L610 170H475Z"/><path fill="#d4cb7c" d="M680 60H854V148L704 180L610 170Z"/><path fill="#a2c871" d="M475 170H610L704 180L640 283H475Z"/><path fill="#57875b" d="M704 180L854 148V283H640Z"/></g><path fill="none" stroke="#91e5da" stroke-width="8" d="M480 256Q575 235 628 154T835 92"/>
+<text x="40" y="326" font-size="13" fill="#b1c4cc">Illustrated preview · Example data</text></g></svg>
